@@ -4,6 +4,7 @@ import sys
 from datetime import datetime, timezone
 from pathlib import Path
 
+
 def collect_system_telemetry() -> dict:
     """Collects basic environment metadata as a dictionary."""
     return {
@@ -15,13 +16,13 @@ def collect_system_telemetry() -> dict:
         "working_directory": str(Path.cwd()),
     }
 
-def save_to_json(data: dict, output_path: Path) -> None:
-    """Writes a dictionary to a formatted JSON file."""
-    with output_path.open("w", encoding="utf-8") as file:
-        json.dump(data, file, indent=4)
-    print(f"Telemetry successfully saved to {output_path}")
+def append_to_jsonl(data: dict, output_path: Path) -> None:
+    """Appends a dictionary as a single JSON line."""
+    with output_path.open("a", encoding="utf-8") as file:
+        file.write(json.dumps(data) + "\n")
+    print(f"Telemetry appended to {output_path}")
 
 if __name__ == "__main__":
     telemetry = collect_system_telemetry()
-    output_file =  Path(__file__).parent / "system_telemetry.json"
-    save_to_json(telemetry, output_file) 
+    output_file =  Path(__file__).parent / "system_telemetry.jsonl"
+    append_to_json(telemetry, output_file) 
