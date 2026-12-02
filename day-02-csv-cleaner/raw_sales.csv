@@ -1,0 +1,9 @@
+order_id,customer_name,product,quantity,unit_price
+1001,  alice smith ,Laptop,1,1200.50
+1002,Bob Jones,Mouse,2,25.00
+1003,charlie brown,Keyboard,three,45.00
+1004,,Monitor,1,300.00
+1005,Diana Prince,USB-C Hub,-1,35.00
+1006,  evan wright,Laptop,2,1200.50
+1007,Fiona Glenanne,Headphones,1,
+1008,Patricia Naui,Headphones,1200

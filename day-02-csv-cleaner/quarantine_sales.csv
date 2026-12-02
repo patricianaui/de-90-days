@@ -1,0 +1,5 @@
+order_id,customer_name,product,quantity,unit_price,error_reason
+1003,charlie brown,Keyboard,three,45.00,Invalid number
+1005,Diana Prince,USB-C Hub,-1,35.00,Non-positive value
+1007,Fiona Glenanne,Headphones,1,,Invalid number
+1008,Patricia Naui,Headphones,1200,,Invalid number

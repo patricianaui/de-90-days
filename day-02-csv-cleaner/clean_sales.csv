@@ -1,0 +1,5 @@
+order_id,customer_name,product,quantity,unit_price,total_amount
+1001,Alice Smith,Laptop,1,1200.5,1200.5
+1002,Bob Jones,Mouse,2,25.0,50.0
+1004,,Monitor,1,300.0,300.0
+1006,Evan Wright,Laptop,2,1200.5,2401.0
